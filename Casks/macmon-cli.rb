@@ -1,9 +1,9 @@
 cask "macmon-cli" do
   arch arm: "arm64", intel: "x64"
 
-  version "6.2.0"
-  sha256 arm:   "373a4ba47246e3d2c5b537eb6fcbac855407c95e7ecc7c5766935230a724c602",
-         intel: "78cf2866661f3e4a841e83e8d4d77c4cf619d72c42af927bebd353099fd72c27"
+  version "7.0.0"
+  sha256 arm:   "bab86ac381f681e62b59b180014d9ef039c300f8ecf270eef96ea187fd471568",
+         intel: "0d9b203caa7391f2a5ae98d8fa502d1ee4da6bd9cfffd75a97a366badbfd8076"
 
   url "https://github.com/galenblakeman/MacMon/releases/download/v#{version}/MacMon.Cli-#{version}-osx-#{arch}.zip"
   name "MacMon CLI"
