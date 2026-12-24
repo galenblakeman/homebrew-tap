@@ -1,9 +1,9 @@
 cask "macmon-app" do
   arch arm: "arm64", intel: "x64"
 
-  version "7.0.1"
-  sha256 arm:   "778a591e184fe6b1150a23dfede08f6e3ef30707985ab3b417f9bbcc46284611",
-         intel: "cc282c11f2e40731980538e435aaf5cf7936f193d7fedd94af4d972dd73ce7fb"
+  version "7.1.0"
+  sha256 arm:   "1d9f5898482f1b4abcdc1960e1973bcd0be4dbff7b8e1345052c494021c44f20",
+         intel: "99cc865ccd50c23386710607cbc2aa14f9278139448b69f3edb03e6a0c6f93c4"
 
   url "https://github.com/galenblakeman/MacMon/releases/download/v#{version}/MacMon-#{version}-osx-#{arch}.zip"
   name "MacMon"
