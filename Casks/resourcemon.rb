@@ -1,9 +1,9 @@
 cask "resourcemon" do
   arch arm: "arm64", intel: "x64"
 
-  version "8.7.0"
-  sha256 arm:   "8ab75f2f24dfd54ee9555f1a5ddd213c5d520a97b9c93c17592bf138330a6d55",
-         intel: "48ebeaac12eafb9cb7f086cc2bb1c49ddbeb3f492da6fdd259bd50130c17b3e0"
+  version "8.7.1"
+  sha256 arm:   "5a93ed7afa84606679b35678136a608d5d5b725a83b331b9673ca81583f8be0d",
+         intel: "3bffc71818cf4a456bae1f8232e42af333d5c7dea54ce0c7b8c9582de47358b3"
 
   url "https://github.com/galenblakeman/ResourceMon/releases/download/v#{version}/ResourceMon-#{version}-macos-#{arch}.zip"
   name "ResourceMon"
